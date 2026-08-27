@@ -1,0 +1,5 @@
+backend,precision,io_binding,mean_ms,p50_ms,p95_ms,p99_ms,std_ms,best_run_ms,worst_run_ms,run_std_ms,fps
+pytorch,fp32,False,7.439,6.899,10.435,12.109,1.367,7.208,7.756,0.23,134.43
+pytorch,fp16,False,15.708,15.864,21.92,28.717,4.325,13.624,17.486,1.315,63.66
+onnxruntime,fp32,False,4.59,4.122,6.942,10.985,1.614,3.658,5.387,0.726,217.84
+onnxruntime,fp32,True,3.347,2.979,4.554,7.809,1.022,3.208,3.515,0.115,298.74
